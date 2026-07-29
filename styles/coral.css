@@ -1,0 +1,37 @@
+/* Coral theme — warm and vibrant, confident energy */
+
+:root {
+  --heading-color: #c44d3e;
+  --accent-color: #e8896a;
+  --rule-color: #c44d3e;
+  --table-header-bg: #c44d3e;
+  --table-header-color: #ffffff;
+  --table-alt-bg: #fdf0ec;
+  --table-border: #e8b5a6;
+  --link-color: #c44d3e;
+  --blockquote-border: #e8896a;
+  --blockquote-bg: #fef5f1;
+  --caption-color: #a67565;
+}
+
+h1 {
+  border-bottom-color: var(--accent-color);
+}
+
+h2 {
+  border-bottom-color: var(--rule-color);
+}
+
+h3 {
+  border-bottom: 1px solid var(--accent-color);
+  padding-bottom: 0.15em;
+}
+
+th {
+  font-weight: 600;
+}
+
+blockquote {
+  border-left-width: 3px;
+  border-radius: 0 4px 4px 0;
+}

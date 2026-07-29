@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }}</title>
+
+  <!-- KaTeX CSS (inline for standalone HTML) -->
+  <style>
+{{ katex_css|safe }}
+  </style>
+
+  <!-- Base + theme CSS (inline for standalone HTML) -->
+  <style>
+{{ base_css|safe }}
+{{ theme_css|safe }}
+  </style>
+
+  {% if print_header %}
+  <!-- Print header -->
+  <style>
+    @media print {
+      .print-header {
+        display: block !important;
+        text-align: center;
+        border-bottom: 2px solid var(--accent-color, #1f3864);
+        padding-bottom: 4px;
+        margin-bottom: 1em;
+        font-size: 10pt;
+        color: var(--heading-color, #1f3864);
+        font-weight: bold;
+      }
+    }
+    .print-header { display: none; }
+  </style>
+  {% endif %}
+</head>
+<body>
+
+  {% if print_header %}
+  <div class="print-header">{{ print_header }}</div>
+  {% endif %}
+
+  {{ content_html|safe }}
+
+  <!-- KaTeX JS (inline for standalone HTML) -->
+  <script>
+{{ katex_js|safe }}
+  </script>
+
+  <!-- Auto-render math -->
+  <script>
+{{ katex_autorender|safe }}
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      renderMathInElement(document.body, {
+        delimiters: [
+          {left: "$$", right: "$$", display: true},
+          {left: "$", right: "$", display: false},
+          {left: "\\[", right: "\\]", display: true},
+          {left: "\\(", right: "\\)", display: false}
+        ],
+        throwOnError: false,
+        errorColor: "#cc0000",
+        strict: false
+      });
+    });
+  </script>
+
+</body>
+</html>

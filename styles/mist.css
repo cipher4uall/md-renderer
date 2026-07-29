@@ -1,0 +1,39 @@
+/* Ocean Mist theme — softer, pastel aesthetic */
+
+:root {
+  --heading-color: #2b4a5c;
+  --accent-color: #5b8e9e;
+  --rule-color: #5b8e9e;
+  --table-header-bg: #cfe0e8;
+  --table-header-color: #2b4a5c;
+  --table-alt-bg: #f0f6f9;
+  --table-border: #a8c5d5;
+  --link-color: #5b8e9e;
+  --blockquote-border: #5b8e9e;
+  --blockquote-bg: #e2edf2;
+  --caption-color: #6b8294;
+}
+
+h1 {
+  border-bottom-color: var(--accent-color);
+}
+
+h2 {
+  border-bottom-color: var(--accent-color);
+  border-bottom-width: 1px;
+}
+
+h3 {
+  border-bottom: 1px solid #a8c5d5;
+  padding-bottom: 0.15em;
+}
+
+th {
+  font-weight: 600;
+}
+
+/* Soft callout-style blockquotes */
+blockquote {
+  border-left-width: 3px;
+  border-radius: 0 4px 4px 0;
+}

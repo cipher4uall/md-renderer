@@ -1,0 +1,37 @@
+/* Sage theme — muted green, earthy and calm */
+
+:root {
+  --heading-color: #4a6b4a;
+  --accent-color: #8fa987;
+  --rule-color: #4a6b4a;
+  --table-header-bg: #4a6b4a;
+  --table-header-color: #ffffff;
+  --table-alt-bg: #f0f5ee;
+  --table-border: #b5c9af;
+  --link-color: #4a6b4a;
+  --blockquote-border: #8fa987;
+  --blockquote-bg: #f4f7f2;
+  --caption-color: #6b7d63;
+}
+
+h1 {
+  border-bottom-color: var(--accent-color);
+}
+
+h2 {
+  border-bottom-color: var(--rule-color);
+}
+
+h3 {
+  border-bottom: 1px solid var(--accent-color);
+  padding-bottom: 0.15em;
+}
+
+th {
+  font-weight: 600;
+}
+
+blockquote {
+  border-left-width: 3px;
+  border-radius: 0 4px 4px 0;
+}

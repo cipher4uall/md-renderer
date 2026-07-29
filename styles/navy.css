@@ -1,0 +1,31 @@
+/* Navy/Gold theme — Shantanu's house style */
+
+:root {
+  --heading-color: #1f3864;
+  --accent-color: #c09b37;
+  --rule-color: #1f3864;
+  --table-header-bg: #1f3864;
+  --table-header-color: #ffffff;
+  --table-alt-bg: #f0f4f8;
+  --table-border: #b0c4de;
+  --link-color: #1f3864;
+  --blockquote-border: #c09b37;
+  --blockquote-bg: #faf8f0;
+  --caption-color: #666666;
+}
+
+h1 {
+  color: var(--heading-color);
+  border-bottom-color: var(--accent-color);
+  border-bottom-width: 2px;
+}
+
+h2 {
+  border-bottom-color: var(--rule-color);
+}
+
+/* Accent underline on h3 */
+h3 {
+  border-bottom: 1px solid var(--accent-color);
+  padding-bottom: 0.15em;
+}

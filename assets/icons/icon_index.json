@@ -1,0 +1,1952 @@
+{
+  "version": "1.0",
+  "source": "Tabler Icons (MIT License)",
+  "url": "https://tabler.io/icons",
+  "license": "MIT",
+  "icon_count": 173,
+  "categories": {
+    "business": [
+      {
+        "name": "award",
+        "file": "business/award.svg",
+        "description": "Award / recognition",
+        "tags": [
+          "prize",
+          "honor",
+          "achievement",
+          "medal"
+        ]
+      },
+      {
+        "name": "briefcase",
+        "file": "business/briefcase.svg",
+        "description": "Briefcase / work",
+        "tags": [
+          "work",
+          "business",
+          "job",
+          "professional",
+          "career"
+        ]
+      },
+      {
+        "name": "cash",
+        "file": "business/cash.svg",
+        "description": "Cash / money",
+        "tags": [
+          "money",
+          "currency",
+          "banknotes",
+          "payment"
+        ]
+      },
+      {
+        "name": "certificate-2",
+        "file": "business/certificate-2.svg",
+        "description": "Certificate (alt style)",
+        "tags": [
+          "credential",
+          "qualification",
+          "document"
+        ]
+      },
+      {
+        "name": "chart-arrows",
+        "file": "business/chart-arrows.svg",
+        "description": "Chart with arrows (change)",
+        "tags": [
+          "graph",
+          "change",
+          "delta",
+          "comparison"
+        ]
+      },
+      {
+        "name": "chart-bar",
+        "file": "business/chart-bar.svg",
+        "description": "Bar chart",
+        "tags": [
+          "graph",
+          "bars",
+          "statistics",
+          "data",
+          "compare"
+        ]
+      },
+      {
+        "name": "chart-dots",
+        "file": "business/chart-dots.svg",
+        "description": "Scatter plot chart",
+        "tags": [
+          "graph",
+          "scatter",
+          "points",
+          "correlation",
+          "data"
+        ]
+      },
+      {
+        "name": "chart-line",
+        "file": "business/chart-line.svg",
+        "description": "Line chart / trend",
+        "tags": [
+          "graph",
+          "trend",
+          "statistics",
+          "data",
+          "progress"
+        ]
+      },
+      {
+        "name": "chart-pie",
+        "file": "business/chart-pie.svg",
+        "description": "Pie chart",
+        "tags": [
+          "graph",
+          "proportion",
+          "distribution",
+          "statistics"
+        ]
+      },
+      {
+        "name": "currency-rupee",
+        "file": "business/currency-rupee.svg",
+        "description": "Indian Rupee currency",
+        "tags": [
+          "inr",
+          "rupee",
+          "india",
+          "money",
+          "₹"
+        ]
+      },
+      {
+        "name": "presentation-analytics",
+        "file": "business/presentation-analytics.svg",
+        "description": "Presentation with charts",
+        "tags": [
+          "analytics",
+          "report",
+          "slides",
+          "data"
+        ]
+      },
+      {
+        "name": "presentation",
+        "file": "business/presentation.svg",
+        "description": "Presentation / slides",
+        "tags": [
+          "slides",
+          "pitch",
+          "deck",
+          "keynote"
+        ]
+      },
+      {
+        "name": "receipt",
+        "file": "business/receipt.svg",
+        "description": "Receipt / invoice",
+        "tags": [
+          "invoice",
+          "bill",
+          "payment",
+          "transaction"
+        ]
+      },
+      {
+        "name": "report-analytics",
+        "file": "business/report-analytics.svg",
+        "description": "Analytics report",
+        "tags": [
+          "analysis",
+          "metrics",
+          "insights",
+          "data"
+        ]
+      },
+      {
+        "name": "report-money",
+        "file": "business/report-money.svg",
+        "description": "Financial report",
+        "tags": [
+          "finance",
+          "money",
+          "budget",
+          "accounting"
+        ]
+      },
+      {
+        "name": "target",
+        "file": "business/target.svg",
+        "description": "Target / goal / objective",
+        "tags": [
+          "goal",
+          "aim",
+          "objective",
+          "kpi",
+          "success"
+        ]
+      },
+      {
+        "name": "trending-down",
+        "file": "business/trending-down.svg",
+        "description": "Downward trend arrow",
+        "tags": [
+          "decline",
+          "decrease",
+          "negative",
+          "loss"
+        ]
+      },
+      {
+        "name": "trending-up",
+        "file": "business/trending-up.svg",
+        "description": "Upward trend arrow",
+        "tags": [
+          "growth",
+          "increase",
+          "improvement",
+          "positive"
+        ]
+      },
+      {
+        "name": "trophy",
+        "file": "business/trophy.svg",
+        "description": "Trophy / achievement",
+        "tags": [
+          "winner",
+          "award",
+          "first-place",
+          "champion"
+        ]
+      },
+      {
+        "name": "wallet",
+        "file": "business/wallet.svg",
+        "description": "Wallet / funds",
+        "tags": [
+          "money",
+          "funds",
+          "payment",
+          "finance"
+        ]
+      }
+    ],
+    "communication": [
+      {
+        "name": "antenna",
+        "file": "communication/antenna.svg",
+        "description": "Antenna / signal",
+        "tags": [
+          "signal",
+          "radio",
+          "wireless",
+          "tower",
+          "receiver"
+        ]
+      },
+      {
+        "name": "bell-ringing",
+        "file": "communication/bell-ringing.svg",
+        "description": "Ringing bell / urgent alert",
+        "tags": [
+          "urgent",
+          "alarm",
+          "notification",
+          "alert"
+        ]
+      },
+      {
+        "name": "bell",
+        "file": "communication/bell.svg",
+        "description": "Notification bell",
+        "tags": [
+          "alert",
+          "notify",
+          "reminder",
+          "alarm"
+        ]
+      },
+      {
+        "name": "broadcast",
+        "file": "communication/broadcast.svg",
+        "description": "Broadcast / multicast",
+        "tags": [
+          "radio",
+          "stream",
+          "publish",
+          "transmit"
+        ]
+      },
+      {
+        "name": "device-tv",
+        "file": "communication/device-tv.svg",
+        "description": "Television / monitor",
+        "tags": [
+          "tv",
+          "screen",
+          "display",
+          "monitor"
+        ]
+      },
+      {
+        "name": "mail-check",
+        "file": "communication/mail-check.svg",
+        "description": "Email with checkmark",
+        "tags": [
+          "sent",
+          "delivered",
+          "confirmed",
+          "email"
+        ]
+      },
+      {
+        "name": "mail-opened",
+        "file": "communication/mail-opened.svg",
+        "description": "Opened email",
+        "tags": [
+          "read",
+          "opened",
+          "email",
+          "viewed"
+        ]
+      },
+      {
+        "name": "mail",
+        "file": "communication/mail.svg",
+        "description": "Email / mail envelope",
+        "tags": [
+          "email",
+          "message",
+          "inbox",
+          "letter"
+        ]
+      },
+      {
+        "name": "message-2",
+        "file": "communication/message-2.svg",
+        "description": "Alternative message icon",
+        "tags": [
+          "chat",
+          "text",
+          "conversation"
+        ]
+      },
+      {
+        "name": "message-circle",
+        "file": "communication/message-circle.svg",
+        "description": "Message in circle",
+        "tags": [
+          "chat",
+          "comment",
+          "bubble",
+          "dialog"
+        ]
+      },
+      {
+        "name": "message",
+        "file": "communication/message.svg",
+        "description": "Message / chat",
+        "tags": [
+          "chat",
+          "text",
+          "conversation",
+          "reply"
+        ]
+      },
+      {
+        "name": "phone-call",
+        "file": "communication/phone-call.svg",
+        "description": "Active phone call",
+        "tags": [
+          "call",
+          "active",
+          "connected",
+          "dial"
+        ]
+      },
+      {
+        "name": "phone-incoming",
+        "file": "communication/phone-incoming.svg",
+        "description": "Incoming call",
+        "tags": [
+          "call",
+          "incoming",
+          "ringing",
+          "receive"
+        ]
+      },
+      {
+        "name": "phone-outgoing",
+        "file": "communication/phone-outgoing.svg",
+        "description": "Outgoing call",
+        "tags": [
+          "call",
+          "outgoing",
+          "dial-out"
+        ]
+      },
+      {
+        "name": "phone",
+        "file": "communication/phone.svg",
+        "description": "Phone / telephone",
+        "tags": [
+          "call",
+          "telephone",
+          "contact",
+          "dial"
+        ]
+      },
+      {
+        "name": "send",
+        "file": "communication/send.svg",
+        "description": "Send / transmit",
+        "tags": [
+          "submit",
+          "deliver",
+          "dispatch",
+          "forward"
+        ]
+      },
+      {
+        "name": "signal-4g",
+        "file": "communication/signal-4g.svg",
+        "description": "4G cellular signal",
+        "tags": [
+          "cellular",
+          "mobile",
+          "lte",
+          "wireless"
+        ]
+      },
+      {
+        "name": "signal-5g",
+        "file": "communication/signal-5g.svg",
+        "description": "5G cellular signal",
+        "tags": [
+          "cellular",
+          "mobile",
+          "5g",
+          "wireless",
+          "fast"
+        ]
+      },
+      {
+        "name": "video-plus",
+        "file": "communication/video-plus.svg",
+        "description": "Add video / create video",
+        "tags": [
+          "record",
+          "create",
+          "add-video",
+          "stream"
+        ]
+      },
+      {
+        "name": "video",
+        "file": "communication/video.svg",
+        "description": "Video / camera",
+        "tags": [
+          "camera",
+          "stream",
+          "record",
+          "media",
+          "film"
+        ]
+      }
+    ],
+    "development": [
+      {
+        "name": "api-app",
+        "file": "development/api-app.svg",
+        "description": "api-app",
+        "tags": [
+          "api-app"
+        ]
+      },
+      {
+        "name": "api",
+        "file": "development/api.svg",
+        "description": "API / interface",
+        "tags": [
+          "interface",
+          "endpoint",
+          "service",
+          "rest",
+          "graphql"
+        ]
+      },
+      {
+        "name": "binary-tree",
+        "file": "development/binary-tree.svg",
+        "description": "Binary tree structure",
+        "tags": [
+          "tree",
+          "hierarchy",
+          "data-structure",
+          "algorithm"
+        ]
+      },
+      {
+        "name": "binary",
+        "file": "development/binary.svg",
+        "description": "Binary numbers",
+        "tags": [
+          "binary",
+          "bits",
+          "data",
+          "encoding",
+          "0101"
+        ]
+      },
+      {
+        "name": "bug",
+        "file": "development/bug.svg",
+        "description": "Bug / defect",
+        "tags": [
+          "error",
+          "defect",
+          "issue",
+          "insect",
+          "debug"
+        ]
+      },
+      {
+        "name": "code",
+        "file": "development/code.svg",
+        "description": "Code / source file",
+        "tags": [
+          "programming",
+          "developer",
+          "syntax",
+          "script"
+        ]
+      },
+      {
+        "name": "command",
+        "file": "development/command.svg",
+        "description": "Command / keyboard shortcut",
+        "tags": [
+          "shortcut",
+          "key",
+          "hotkey",
+          "cmd"
+        ]
+      },
+      {
+        "name": "components",
+        "file": "development/components.svg",
+        "description": "UI components / modules",
+        "tags": [
+          "modules",
+          "parts",
+          "elements",
+          "blocks"
+        ]
+      },
+      {
+        "name": "container",
+        "file": "development/container.svg",
+        "description": "Container / Docker",
+        "tags": [
+          "docker",
+          "kubernetes",
+          "pod",
+          "package",
+          "isolate"
+        ]
+      },
+      {
+        "name": "git-branch",
+        "file": "development/git-branch.svg",
+        "description": "Git branch",
+        "tags": [
+          "version-control",
+          "branch",
+          "vcs",
+          "fork"
+        ]
+      },
+      {
+        "name": "git-commit",
+        "file": "development/git-commit.svg",
+        "description": "Git commit",
+        "tags": [
+          "version-control",
+          "commit",
+          "save",
+          "checkpoint"
+        ]
+      },
+      {
+        "name": "git-merge",
+        "file": "development/git-merge.svg",
+        "description": "Git merge",
+        "tags": [
+          "version-control",
+          "merge",
+          "combine",
+          "integrate"
+        ]
+      },
+      {
+        "name": "git-pull-request",
+        "file": "development/git-pull-request.svg",
+        "description": "Pull request / merge request",
+        "tags": [
+          "pr",
+          "review",
+          "merge-request",
+          "contribute"
+        ]
+      },
+      {
+        "name": "puzzle",
+        "file": "development/puzzle.svg",
+        "description": "Puzzle piece / plugin",
+        "tags": [
+          "plugin",
+          "extension",
+          "module",
+          "component"
+        ]
+      },
+      {
+        "name": "settings-cog",
+        "file": "development/settings-cog.svg",
+        "description": "Settings cog (alternative)",
+        "tags": [
+          "config",
+          "gear",
+          "options",
+          "mechanism"
+        ]
+      },
+      {
+        "name": "settings",
+        "file": "development/settings.svg",
+        "description": "Settings / preferences gear",
+        "tags": [
+          "config",
+          "preferences",
+          "gear",
+          "options"
+        ]
+      },
+      {
+        "name": "source-code",
+        "file": "development/source-code.svg",
+        "description": "Source code view",
+        "tags": [
+          "code",
+          "programming",
+          "view",
+          "editor"
+        ]
+      },
+      {
+        "name": "terminal-2",
+        "file": "development/terminal-2.svg",
+        "description": "Alternative terminal icon",
+        "tags": [
+          "cli",
+          "shell",
+          "console",
+          "prompt"
+        ]
+      },
+      {
+        "name": "terminal",
+        "file": "development/terminal.svg",
+        "description": "Terminal / command line",
+        "tags": [
+          "cli",
+          "shell",
+          "console",
+          "bash",
+          "cmd"
+        ]
+      },
+      {
+        "name": "tool",
+        "file": "development/tool.svg",
+        "description": "Tool / utility",
+        "tags": [
+          "utility",
+          "implement",
+          "build",
+          "craft"
+        ]
+      }
+    ],
+    "files": [
+      {
+        "name": "file-check",
+        "file": "files/file-check.svg",
+        "description": "Verified file",
+        "tags": [
+          "approved",
+          "verified",
+          "checked",
+          "file"
+        ]
+      },
+      {
+        "name": "file-code",
+        "file": "files/file-code.svg",
+        "description": "Code file",
+        "tags": [
+          "source",
+          "script",
+          "programming",
+          "file"
+        ]
+      },
+      {
+        "name": "file-diff",
+        "file": "files/file-diff.svg",
+        "description": "File diff / changes",
+        "tags": [
+          "diff",
+          "compare",
+          "changes",
+          "patch"
+        ]
+      },
+      {
+        "name": "file-download",
+        "file": "files/file-download.svg",
+        "description": "Download file",
+        "tags": [
+          "save",
+          "fetch",
+          "transfer",
+          "export"
+        ]
+      },
+      {
+        "name": "file-spreadsheet",
+        "file": "files/file-spreadsheet.svg",
+        "description": "Spreadsheet file",
+        "tags": [
+          "excel",
+          "csv",
+          "data",
+          "table",
+          "xls"
+        ]
+      },
+      {
+        "name": "file-symlink",
+        "file": "files/file-symlink.svg",
+        "description": "Symbolic link file",
+        "tags": [
+          "symlink",
+          "shortcut",
+          "alias",
+          "link"
+        ]
+      },
+      {
+        "name": "file-text",
+        "file": "files/file-text.svg",
+        "description": "Text file",
+        "tags": [
+          "document",
+          "txt",
+          "notes",
+          "page",
+          "text"
+        ]
+      },
+      {
+        "name": "file-type-csv",
+        "file": "files/file-type-csv.svg",
+        "description": "CSV data file",
+        "tags": [
+          "csv",
+          "data",
+          "export",
+          "spreadsheet"
+        ]
+      },
+      {
+        "name": "file-type-doc",
+        "file": "files/file-type-doc.svg",
+        "description": "Word document",
+        "tags": [
+          "doc",
+          "word",
+          "document",
+          "microsoft"
+        ]
+      },
+      {
+        "name": "file-type-docx",
+        "file": "files/file-type-docx.svg",
+        "description": "Word document (docx)",
+        "tags": [
+          "docx",
+          "word",
+          "document",
+          "microsoft"
+        ]
+      },
+      {
+        "name": "file-type-html",
+        "file": "files/file-type-html.svg",
+        "description": "HTML web file",
+        "tags": [
+          "html",
+          "web",
+          "page",
+          "markup"
+        ]
+      },
+      {
+        "name": "file-type-jpg",
+        "file": "files/file-type-jpg.svg",
+        "description": "JPG image file",
+        "tags": [
+          "jpg",
+          "jpeg",
+          "image",
+          "picture",
+          "photo"
+        ]
+      },
+      {
+        "name": "file-type-pdf",
+        "file": "files/file-type-pdf.svg",
+        "description": "PDF file",
+        "tags": [
+          "pdf",
+          "document",
+          "adobe",
+          "portable"
+        ]
+      },
+      {
+        "name": "file-type-png",
+        "file": "files/file-type-png.svg",
+        "description": "PNG image file",
+        "tags": [
+          "png",
+          "image",
+          "picture",
+          "photo"
+        ]
+      },
+      {
+        "name": "file-type-ppt",
+        "file": "files/file-type-ppt.svg",
+        "description": "PowerPoint presentation",
+        "tags": [
+          "ppt",
+          "powerpoint",
+          "slides",
+          "presentation"
+        ]
+      },
+      {
+        "name": "file-type-txt",
+        "file": "files/file-type-txt.svg",
+        "description": "Plain text file",
+        "tags": [
+          "txt",
+          "text",
+          "plain",
+          "notes"
+        ]
+      },
+      {
+        "name": "file-type-xls",
+        "file": "files/file-type-xls.svg",
+        "description": "Excel spreadsheet",
+        "tags": [
+          "excel",
+          "spreadsheet",
+          "microsoft",
+          "xls"
+        ]
+      },
+      {
+        "name": "file-type-zip",
+        "file": "files/file-type-zip.svg",
+        "description": "ZIP archive",
+        "tags": [
+          "zip",
+          "archive",
+          "compressed",
+          "package"
+        ]
+      },
+      {
+        "name": "file-upload",
+        "file": "files/file-upload.svg",
+        "description": "Upload file",
+        "tags": [
+          "send",
+          "transfer",
+          "import",
+          "attach"
+        ]
+      },
+      {
+        "name": "file-x",
+        "file": "files/file-x.svg",
+        "description": "Deleted / rejected file",
+        "tags": [
+          "removed",
+          "failed",
+          "error",
+          "file"
+        ]
+      },
+      {
+        "name": "file",
+        "file": "files/file.svg",
+        "description": "Generic file",
+        "tags": [
+          "document",
+          "page",
+          "sheet"
+        ]
+      },
+      {
+        "name": "files",
+        "file": "files/files.svg",
+        "description": "Multiple files",
+        "tags": [
+          "documents",
+          "batch",
+          "folder",
+          "collection"
+        ]
+      },
+      {
+        "name": "folder-open",
+        "file": "files/folder-open.svg",
+        "description": "Open folder",
+        "tags": [
+          "browse",
+          "directory",
+          "open",
+          "contents"
+        ]
+      },
+      {
+        "name": "folder-plus",
+        "file": "files/folder-plus.svg",
+        "description": "Create new folder",
+        "tags": [
+          "new",
+          "add",
+          "create",
+          "directory"
+        ]
+      },
+      {
+        "name": "folder",
+        "file": "files/folder.svg",
+        "description": "Folder / directory",
+        "tags": [
+          "directory",
+          "group",
+          "container",
+          "organize"
+        ]
+      }
+    ],
+    "infrastructure": [
+      {
+        "name": "bolt",
+        "file": "infrastructure/bolt.svg",
+        "description": "Lightning bolt / power",
+        "tags": [
+          "energy",
+          "power",
+          "electricity",
+          "fast",
+          "surge"
+        ]
+      },
+      {
+        "name": "building-bridge",
+        "file": "infrastructure/building-bridge.svg",
+        "description": "building-bridge",
+        "tags": [
+          "building-bridge"
+        ]
+      },
+      {
+        "name": "building-skyscraper",
+        "file": "infrastructure/building-skyscraper.svg",
+        "description": "building-skyscraper",
+        "tags": [
+          "building-skyscraper"
+        ]
+      },
+      {
+        "name": "building",
+        "file": "infrastructure/building.svg",
+        "description": "Building / office block",
+        "tags": [
+          "office",
+          "company",
+          "headquarters",
+          "facility"
+        ]
+      },
+      {
+        "name": "cloud-computing",
+        "file": "infrastructure/cloud-computing.svg",
+        "description": "cloud-computing",
+        "tags": [
+          "cloud-computing"
+        ]
+      },
+      {
+        "name": "cloud",
+        "file": "infrastructure/cloud.svg",
+        "description": "Cloud computing symbol",
+        "tags": [
+          "aws",
+          "azure",
+          "gcp",
+          "remote",
+          "saas"
+        ]
+      },
+      {
+        "name": "database",
+        "file": "infrastructure/database.svg",
+        "description": "Database storage cylinder",
+        "tags": [
+          "storage",
+          "data",
+          "db",
+          "sql",
+          "record"
+        ]
+      },
+      {
+        "name": "globe",
+        "file": "infrastructure/globe.svg",
+        "description": "Globe / internet",
+        "tags": [
+          "world",
+          "web",
+          "internet",
+          "global",
+          "www"
+        ]
+      },
+      {
+        "name": "home",
+        "file": "infrastructure/home.svg",
+        "description": "Home / homepage",
+        "tags": [
+          "house",
+          "main",
+          "landing",
+          "start"
+        ]
+      },
+      {
+        "name": "map-pin",
+        "file": "infrastructure/map-pin.svg",
+        "description": "Location marker pin",
+        "tags": [
+          "location",
+          "geo",
+          "address",
+          "place",
+          "gps"
+        ]
+      },
+      {
+        "name": "network",
+        "file": "infrastructure/network.svg",
+        "description": "Network connections diagram",
+        "tags": [
+          "lan",
+          "wan",
+          "topology",
+          "nodes"
+        ]
+      },
+      {
+        "name": "router",
+        "file": "infrastructure/router.svg",
+        "description": "Network router device",
+        "tags": [
+          "network",
+          "switch",
+          "gateway",
+          "lan"
+        ]
+      },
+      {
+        "name": "server-cog",
+        "file": "infrastructure/server-cog.svg",
+        "description": "Server with configuration gear",
+        "tags": [
+          "hardware",
+          "config",
+          "settings",
+          "host"
+        ]
+      },
+      {
+        "name": "server",
+        "file": "infrastructure/server.svg",
+        "description": "Server hardware unit",
+        "tags": [
+          "hardware",
+          "host",
+          "machine",
+          "compute"
+        ]
+      },
+      {
+        "name": "wifi",
+        "file": "infrastructure/wifi.svg",
+        "description": "WiFi wireless signal",
+        "tags": [
+          "wireless",
+          "internet",
+          "network",
+          "hotspot"
+        ]
+      },
+      {
+        "name": "world",
+        "file": "infrastructure/world.svg",
+        "description": "World map symbol",
+        "tags": [
+          "global",
+          "earth",
+          "planet",
+          "international"
+        ]
+      }
+    ],
+    "misc": [
+      {
+        "name": "bulb",
+        "file": "misc/bulb.svg",
+        "description": "Light bulb / idea",
+        "tags": [
+          "idea",
+          "insight",
+          "tip",
+          "suggestion",
+          "light"
+        ]
+      },
+      {
+        "name": "calendar-event",
+        "file": "misc/calendar-event.svg",
+        "description": "Calendar with event",
+        "tags": [
+          "event",
+          "appointment",
+          "meeting",
+          "schedule"
+        ]
+      },
+      {
+        "name": "calendar-stats",
+        "file": "misc/calendar-stats.svg",
+        "description": "Calendar with statistics",
+        "tags": [
+          "stats",
+          "schedule",
+          "tracking",
+          "timeline"
+        ]
+      },
+      {
+        "name": "calendar",
+        "file": "misc/calendar.svg",
+        "description": "Calendar / date",
+        "tags": [
+          "date",
+          "schedule",
+          "month",
+          "event",
+          "planner"
+        ]
+      },
+      {
+        "name": "clipboard-check",
+        "file": "misc/clipboard-check.svg",
+        "description": "Clipboard with check (task done)",
+        "tags": [
+          "task",
+          "complete",
+          "todo",
+          "checked"
+        ]
+      },
+      {
+        "name": "clipboard",
+        "file": "misc/clipboard.svg",
+        "description": "Clipboard / copy",
+        "tags": [
+          "copy",
+          "paste",
+          "board",
+          "notes",
+          "clip"
+        ]
+      },
+      {
+        "name": "clock",
+        "file": "misc/clock.svg",
+        "description": "Clock / time",
+        "tags": [
+          "time",
+          "watch",
+          "duration",
+          "schedule",
+          "hour"
+        ]
+      },
+      {
+        "name": "columns",
+        "file": "misc/columns.svg",
+        "description": "Columns / grid layout",
+        "tags": [
+          "layout",
+          "grid",
+          "columns",
+          "table",
+          "structure"
+        ]
+      },
+      {
+        "name": "eye-check",
+        "file": "misc/eye-check.svg",
+        "description": "Eye with check (viewed)",
+        "tags": [
+          "seen",
+          "viewed",
+          "confirmed",
+          "watched"
+        ]
+      },
+      {
+        "name": "eye-off",
+        "file": "misc/eye-off.svg",
+        "description": "Eye off / hidden",
+        "tags": [
+          "hidden",
+          "invisible",
+          "private",
+          "hide",
+          "masked"
+        ]
+      },
+      {
+        "name": "eye",
+        "file": "misc/eye.svg",
+        "description": "Eye / view / inspect",
+        "tags": [
+          "view",
+          "watch",
+          "observe",
+          "inspect",
+          "visible"
+        ]
+      },
+      {
+        "name": "filter",
+        "file": "misc/filter.svg",
+        "description": "Filter / refine",
+        "tags": [
+          "search",
+          "refine",
+          "narrow",
+          "sort",
+          "query"
+        ]
+      },
+      {
+        "name": "flame",
+        "file": "misc/flame.svg",
+        "description": "Flame / hot / trending",
+        "tags": [
+          "hot",
+          "trending",
+          "popular",
+          "fire",
+          "burn"
+        ]
+      },
+      {
+        "name": "history",
+        "file": "misc/history.svg",
+        "description": "History / log",
+        "tags": [
+          "log",
+          "past",
+          "timeline",
+          "changes",
+          "audit"
+        ]
+      },
+      {
+        "name": "key",
+        "file": "misc/key.svg",
+        "description": "Key / access key",
+        "tags": [
+          "access",
+          "password",
+          "credential",
+          "security",
+          "apikey"
+        ]
+      },
+      {
+        "name": "layout",
+        "file": "misc/layout.svg",
+        "description": "Page layout / grid",
+        "tags": [
+          "design",
+          "grid",
+          "template",
+          "structure",
+          "frame"
+        ]
+      },
+      {
+        "name": "list-check",
+        "file": "misc/list-check.svg",
+        "description": "List with checkmarks",
+        "tags": [
+          "todo",
+          "checklist",
+          "tasks",
+          "complete"
+        ]
+      },
+      {
+        "name": "list",
+        "file": "misc/list.svg",
+        "description": "List / bullet list",
+        "tags": [
+          "items",
+          "bullet",
+          "ordered",
+          "checklist"
+        ]
+      },
+      {
+        "name": "lock-open",
+        "file": "misc/lock-open.svg",
+        "description": "Unlocked / open access",
+        "tags": [
+          "unlocked",
+          "open",
+          "unlock",
+          "access"
+        ]
+      },
+      {
+        "name": "lock",
+        "file": "misc/lock.svg",
+        "description": "Locked / secured",
+        "tags": [
+          "locked",
+          "secure",
+          "closed",
+          "padlock",
+          "privacy"
+        ]
+      },
+      {
+        "name": "note",
+        "file": "misc/note.svg",
+        "description": "Note / annotation",
+        "tags": [
+          "annotation",
+          "memo",
+          "remark",
+          "comment",
+          "sticky"
+        ]
+      },
+      {
+        "name": "rocket",
+        "file": "misc/rocket.svg",
+        "description": "Rocket / launch / deploy",
+        "tags": [
+          "launch",
+          "deploy",
+          "release",
+          "startup",
+          "fast"
+        ]
+      },
+      {
+        "name": "ruler",
+        "file": "misc/ruler.svg",
+        "description": "Ruler / measurement",
+        "tags": [
+          "measure",
+          "size",
+          "dimension",
+          "precision",
+          "scale"
+        ]
+      },
+      {
+        "name": "search",
+        "file": "misc/search.svg",
+        "description": "Search / find",
+        "tags": [
+          "find",
+          "lookup",
+          "query",
+          "magnify",
+          "discover"
+        ]
+      },
+      {
+        "name": "shield-check",
+        "file": "misc/shield-check.svg",
+        "description": "Verified shield",
+        "tags": [
+          "secure",
+          "verified",
+          "protected",
+          "trusted"
+        ]
+      },
+      {
+        "name": "shield-lock",
+        "file": "misc/shield-lock.svg",
+        "description": "Shield with lock",
+        "tags": [
+          "security",
+          "encryption",
+          "protected",
+          "secure"
+        ]
+      },
+      {
+        "name": "shield",
+        "file": "misc/shield.svg",
+        "description": "Security shield",
+        "tags": [
+          "security",
+          "protection",
+          "defence",
+          "guard",
+          "safe"
+        ]
+      },
+      {
+        "name": "sparkles",
+        "file": "misc/sparkles.svg",
+        "description": "Sparkles / new / special",
+        "tags": [
+          "new",
+          "special",
+          "magic",
+          "highlight",
+          "shine"
+        ]
+      },
+      {
+        "name": "timeline",
+        "file": "misc/timeline.svg",
+        "description": "Timeline view",
+        "tags": [
+          "chronology",
+          "sequence",
+          "events",
+          "history"
+        ]
+      }
+    ],
+    "people": [
+      {
+        "name": "certificate",
+        "file": "people/certificate.svg",
+        "description": "Certificate / diploma",
+        "tags": [
+          "award",
+          "qualification",
+          "credential",
+          "document"
+        ]
+      },
+      {
+        "name": "id-badge-2",
+        "file": "people/id-badge-2.svg",
+        "description": "Alternative ID badge",
+        "tags": [
+          "card",
+          "identity",
+          "credential",
+          "visitor"
+        ]
+      },
+      {
+        "name": "id-badge",
+        "file": "people/id-badge.svg",
+        "description": "ID badge / identification",
+        "tags": [
+          "card",
+          "identity",
+          "credential",
+          "pass"
+        ]
+      },
+      {
+        "name": "mood-check",
+        "file": "people/mood-check.svg",
+        "description": "mood-check",
+        "tags": [
+          "mood-check"
+        ]
+      },
+      {
+        "name": "mood-smile",
+        "file": "people/mood-smile.svg",
+        "description": "Smiling face / positive",
+        "tags": [
+          "happy",
+          "success",
+          "positive",
+          "satisfied"
+        ]
+      },
+      {
+        "name": "robot",
+        "file": "people/robot.svg",
+        "description": "Robot / automation",
+        "tags": [
+          "ai",
+          "bot",
+          "automation",
+          "machine-learning",
+          "assistant"
+        ]
+      },
+      {
+        "name": "user-check",
+        "file": "people/user-check.svg",
+        "description": "User with checkmark (verified)",
+        "tags": [
+          "verified",
+          "confirmed",
+          "approved",
+          "active"
+        ]
+      },
+      {
+        "name": "user-circle",
+        "file": "people/user-circle.svg",
+        "description": "User in circular avatar",
+        "tags": [
+          "avatar",
+          "profile",
+          "account",
+          "person"
+        ]
+      },
+      {
+        "name": "user-minus",
+        "file": "people/user-minus.svg",
+        "description": "Remove user",
+        "tags": [
+          "delete",
+          "deactivate",
+          "remove-user"
+        ]
+      },
+      {
+        "name": "user-plus",
+        "file": "people/user-plus.svg",
+        "description": "Add new user",
+        "tags": [
+          "register",
+          "signup",
+          "invite",
+          "create-user"
+        ]
+      },
+      {
+        "name": "user-shield",
+        "file": "people/user-shield.svg",
+        "description": "User with security shield",
+        "tags": [
+          "admin",
+          "protected",
+          "guard",
+          "secure-user"
+        ]
+      },
+      {
+        "name": "user-star",
+        "file": "people/user-star.svg",
+        "description": "Star user / premium user",
+        "tags": [
+          "premium",
+          "vip",
+          "featured",
+          "favorite-user"
+        ]
+      },
+      {
+        "name": "user-x",
+        "file": "people/user-x.svg",
+        "description": "User blocked / rejected",
+        "tags": [
+          "blocked",
+          "denied",
+          "banned",
+          "reject"
+        ]
+      },
+      {
+        "name": "user",
+        "file": "people/user.svg",
+        "description": "Single user / person",
+        "tags": [
+          "person",
+          "account",
+          "profile",
+          "individual"
+        ]
+      },
+      {
+        "name": "users-group",
+        "file": "people/users-group.svg",
+        "description": "users-group",
+        "tags": [
+          "users-group"
+        ]
+      },
+      {
+        "name": "users",
+        "file": "people/users.svg",
+        "description": "Group of users",
+        "tags": [
+          "team",
+          "group",
+          "people",
+          "multiple",
+          "staff"
+        ]
+      }
+    ],
+    "ui": [
+      {
+        "name": "alert-circle",
+        "file": "ui/alert-circle.svg",
+        "description": "Alert in circle (info)",
+        "tags": [
+          "warning",
+          "notice",
+          "attention",
+          "caution"
+        ]
+      },
+      {
+        "name": "alert-triangle",
+        "file": "ui/alert-triangle.svg",
+        "description": "Warning triangle",
+        "tags": [
+          "warning",
+          "caution",
+          "danger",
+          "risk",
+          "hazard"
+        ]
+      },
+      {
+        "name": "arrow-down",
+        "file": "ui/arrow-down.svg",
+        "description": "Down arrow / decrease",
+        "tags": [
+          "down",
+          "decrease",
+          "fall",
+          "descend"
+        ]
+      },
+      {
+        "name": "arrow-left",
+        "file": "ui/arrow-left.svg",
+        "description": "Left arrow / back",
+        "tags": [
+          "back",
+          "previous",
+          "return",
+          "undo"
+        ]
+      },
+      {
+        "name": "arrow-right",
+        "file": "ui/arrow-right.svg",
+        "description": "Right arrow / next",
+        "tags": [
+          "forward",
+          "next",
+          "proceed",
+          "go"
+        ]
+      },
+      {
+        "name": "arrow-up",
+        "file": "ui/arrow-up.svg",
+        "description": "Up arrow / increase",
+        "tags": [
+          "up",
+          "increase",
+          "rise",
+          "ascend"
+        ]
+      },
+      {
+        "name": "bookmark",
+        "file": "ui/bookmark.svg",
+        "description": "Bookmark / save",
+        "tags": [
+          "save",
+          "mark",
+          "favorite",
+          "remember"
+        ]
+      },
+      {
+        "name": "check",
+        "file": "ui/check.svg",
+        "description": "Checkmark / done",
+        "tags": [
+          "done",
+          "yes",
+          "confirm",
+          "complete",
+          "tick"
+        ]
+      },
+      {
+        "name": "chevron-down",
+        "file": "ui/chevron-down.svg",
+        "description": "Down chevron / collapse",
+        "tags": [
+          "down",
+          "collapse",
+          "expand",
+          "detail"
+        ]
+      },
+      {
+        "name": "chevron-right",
+        "file": "ui/chevron-right.svg",
+        "description": "Right chevron / expand",
+        "tags": [
+          "next",
+          "expand",
+          "forward",
+          "detail"
+        ]
+      },
+      {
+        "name": "circle-check",
+        "file": "ui/circle-check.svg",
+        "description": "Checkmark in circle",
+        "tags": [
+          "done",
+          "verified",
+          "confirmed",
+          "complete"
+        ]
+      },
+      {
+        "name": "circle-dot",
+        "file": "ui/circle-dot.svg",
+        "description": "Circle with center dot",
+        "tags": [
+          "target",
+          "point",
+          "marker",
+          "node"
+        ]
+      },
+      {
+        "name": "circle-x",
+        "file": "ui/circle-x.svg",
+        "description": "X in circle (rejected)",
+        "tags": [
+          "cancel",
+          "close",
+          "failed",
+          "error",
+          "blocked"
+        ]
+      },
+      {
+        "name": "circle",
+        "file": "ui/circle.svg",
+        "description": "Empty circle / bullet",
+        "tags": [
+          "bullet",
+          "dot",
+          "round",
+          "shape"
+        ]
+      },
+      {
+        "name": "dots-circle-horizontal",
+        "file": "ui/dots-circle-horizontal.svg",
+        "description": "dots-circle-horizontal",
+        "tags": [
+          "dots-circle-horizontal"
+        ]
+      },
+      {
+        "name": "flag-2",
+        "file": "ui/flag-2.svg",
+        "description": "Alternative flag",
+        "tags": [
+          "milestone",
+          "marker",
+          "priority"
+        ]
+      },
+      {
+        "name": "flag",
+        "file": "ui/flag.svg",
+        "description": "Flag / milestone",
+        "tags": [
+          "milestone",
+          "marker",
+          "priority",
+          "report"
+        ]
+      },
+      {
+        "name": "heart",
+        "file": "ui/heart.svg",
+        "description": "Heart / like",
+        "tags": [
+          "like",
+          "love",
+          "favorite",
+          "appreciate"
+        ]
+      },
+      {
+        "name": "help-circle",
+        "file": "ui/help-circle.svg",
+        "description": "Help / question mark",
+        "tags": [
+          "question",
+          "support",
+          "faq",
+          "unknown"
+        ]
+      },
+      {
+        "name": "info-circle",
+        "file": "ui/info-circle.svg",
+        "description": "Information circle (i)",
+        "tags": [
+          "info",
+          "help",
+          "details",
+          "about",
+          "note"
+        ]
+      },
+      {
+        "name": "minus",
+        "file": "ui/minus.svg",
+        "description": "Minus / remove / subtract",
+        "tags": [
+          "remove",
+          "subtract",
+          "less",
+          "delete"
+        ]
+      },
+      {
+        "name": "plus",
+        "file": "ui/plus.svg",
+        "description": "Plus / add / create",
+        "tags": [
+          "add",
+          "create",
+          "new",
+          "insert",
+          "increase"
+        ]
+      },
+      {
+        "name": "square-check",
+        "file": "ui/square-check.svg",
+        "description": "Checked checkbox",
+        "tags": [
+          "done",
+          "selected",
+          "complete",
+          "tick-box"
+        ]
+      },
+      {
+        "name": "square",
+        "file": "ui/square.svg",
+        "description": "Empty square / checkbox",
+        "tags": [
+          "box",
+          "shape",
+          "container",
+          "frame"
+        ]
+      },
+      {
+        "name": "star",
+        "file": "ui/star.svg",
+        "description": "Star / favorite",
+        "tags": [
+          "favorite",
+          "rating",
+          "review",
+          "featured",
+          "premium"
+        ]
+      },
+      {
+        "name": "tag",
+        "file": "ui/tag.svg",
+        "description": "Tag / label",
+        "tags": [
+          "label",
+          "category",
+          "keyword",
+          "marker"
+        ]
+      },
+      {
+        "name": "x",
+        "file": "ui/x.svg",
+        "description": "X mark / close / cancel",
+        "tags": [
+          "close",
+          "cancel",
+          "no",
+          "delete",
+          "wrong",
+          "cross"
+        ]
+      }
+    ]
+  }
+}

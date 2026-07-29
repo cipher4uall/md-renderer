@@ -1,0 +1,315 @@
+:root {
+  /* Base typography */
+  --body-font: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+  --mono-font: 'SF Mono', 'Fira Code', 'JetBrains Mono', Consolas, monospace;
+  --body-size: 11pt;
+  --body-line-height: 1.6;
+  --body-color: #2e2e2e;
+  --heading-font: var(--body-font);
+
+  /* Page layout */
+  --page-max-width: 800px;
+  --page-margin: 2rem;
+  --page-bg: #ffffff;
+
+  /* Default theme colours (overridden by theme CSS) */
+  --heading-color: #1f3864;
+  --accent-color: #1f3864;
+  --rule-color: #1f3864;
+  --table-header-bg: #1f3864;
+  --table-header-color: #ffffff;
+  --table-alt-bg: #f0f4f8;
+  --table-border: #cccccc;
+  --link-color: #1f3864;
+  --code-bg: #f5f5f5;
+  --code-border: #e0e0e0;
+  --blockquote-border: #1f3864;
+  --blockquote-bg: #f7f7f7;
+  --caption-color: #666666;
+}
+
+/* ===== Reset & base ===== */
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  font-family: var(--body-font);
+  font-size: var(--body-size);
+  line-height: var(--body-line-height);
+  color: var(--body-color);
+  background: var(--page-bg);
+  margin: 0;
+  padding: var(--page-margin);
+  max-width: var(--page-max-width);
+  margin: 0 auto;
+}
+
+/* ===== Headings ===== */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--heading-font);
+  color: var(--heading-color);
+  margin-top: 1.5em;
+  margin-bottom: 0.5em;
+  line-height: 1.3;
+}
+
+h1 {
+  font-size: 1.8em;
+  text-align: center;
+  border-bottom: 2px solid var(--rule-color);
+  padding-bottom: 0.3em;
+  margin-top: 0.5em;
+}
+
+h2 {
+  font-size: 1.5em;
+  border-bottom: 1px solid var(--rule-color);
+  padding-bottom: 0.2em;
+}
+
+h3 { font-size: 1.25em; }
+h4 { font-size: 1.1em; font-style: italic; }
+h5 { font-size: 1.0em; }
+h6 { font-size: 0.9em; color: var(--caption-color); }
+
+/* ===== Paragraphs ===== */
+p { margin: 0.5em 0; }
+
+/* ===== Lists ===== */
+ul, ol { margin: 0.5em 0; padding-left: 1.8em; }
+li { margin: 0.2em 0; }
+
+/* ===== Tables ===== */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 1em 0;
+  font-size: 0.95em;
+}
+
+th, td {
+  border: 1px solid var(--table-border);
+  padding: 6px 10px;
+  text-align: left;
+}
+
+th {
+  background: var(--table-header-bg);
+  color: var(--table-header-color);
+  font-weight: bold;
+}
+
+tr:nth-child(even) td {
+  background: var(--table-alt-bg);
+}
+
+/* ===== Code ===== */
+code {
+  font-family: var(--mono-font);
+  font-size: 0.9em;
+  background: var(--code-bg);
+  border: 1px solid var(--code-border);
+  border-radius: 3px;
+  padding: 0.1em 0.3em;
+}
+
+pre {
+  background: var(--code-bg);
+  border: 1px solid var(--code-border);
+  border-radius: 4px;
+  padding: 0.8em;
+  overflow-x: auto;
+}
+
+pre code {
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+/* ===== Blockquotes ===== */
+blockquote {
+  border-left: 4px solid var(--blockquote-border);
+  background: var(--blockquote-bg);
+  margin: 1em 0;
+  padding: 0.5em 1em;
+}
+
+blockquote p { margin: 0.3em 0; }
+
+/* ===== Links ===== */
+a {
+  color: var(--link-color);
+  text-decoration: none;
+}
+a:hover { text-decoration: underline; }
+
+/* ===== Horizontal rules ===== */
+hr {
+  border: none;
+  border-top: 1px solid var(--rule-color);
+  margin: 1.5em 0;
+}
+
+/* ===== Figures ===== */
+figure {
+  margin: 1.5em 0;
+  text-align: center;
+}
+
+figure img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* ===== Mermaid diagrams ===== */
+.mermaid-diagram {
+  margin: 1.5em 0;
+  text-align: center;
+}
+
+.mermaid-diagram svg {
+  max-width: 100%;
+  height: auto;
+}
+
+/* ===== Inline icons ===== */
+.icon-inline svg,
+.icon-small svg,
+.icon-large svg {
+  display: inline-block;
+  vertical-align: text-bottom;
+  width: 1.2em;
+  height: 1.2em;
+  stroke: currentColor;
+  fill: none;
+}
+
+.icon-small svg {
+  width: 0.9em;
+  height: 0.9em;
+}
+
+.icon-large svg {
+  width: 2em;
+  height: 2em;
+  vertical-align: middle;
+}
+
+/* Semantic icon colors */
+.icon-success { color: #2d8a4e; }
+.icon-danger { color: #c44d3e; }
+.icon-warning { color: #c09b37; }
+.icon-info { color: #1f3864; }
+.icon-muted { color: #888888; }
+
+/* Print: keep icons visible */
+@media print {
+  .icon-inline svg,
+  .icon-small svg,
+  .icon-large svg {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+/* ===== Figure captions ===== */
+figcaption, .caption {
+  text-align: center;
+  font-style: italic;
+  font-size: 0.85em;
+  color: var(--caption-color);
+  margin: 0.3em 0 1em 0;
+}
+
+/* ===== Math ===== */
+/* KaTeX will inject its own styling; these are fallbacks */
+.math-inline { font-style: italic; }
+.math-block {
+  display: block;
+  text-align: center;
+  margin: 1em 0;
+  font-style: italic;
+  overflow-x: auto;
+}
+
+/* ===== Print styles ===== */
+@page {
+  size: A4;
+  margin: 2cm 2.5cm 2cm 2.5cm;
+}
+
+@media print {
+  body {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+    font-size: 11pt;
+    background: #ffffff;
+  }
+
+  /* Headings: avoid orphaning at page bottom */
+  h1, h2, h3, h4, h5, h6 {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  /* H1 starts on a new page (except the first one) */
+  h1 {
+    page-break-before: always;
+    break-before: page;
+  }
+  body > h1:first-of-type {
+    page-break-before: avoid;
+    break-before: avoid;
+  }
+
+  /* Keep tables, code blocks, blockquotes intact */
+  table, pre, blockquote, figure {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* Save ink: lighter table borders, no alt-row background */
+  table {
+    border-color: #999;
+  }
+  th {
+    background: #f0f0f0 !important;
+    color: #333 !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  tr:nth-child(even) td {
+    background: transparent !important;
+  }
+
+  /* Links: show URL in parentheses (optional, commented out for cleaner output) */
+  /* a[href]::after { content: " (" attr(href) ")"; font-size: 0.8em; color: #666; } */
+
+  /* Page break utility class */
+  .page-break {
+    page-break-before: always;
+    break-before: page;
+  }
+
+  /* Avoid breaking between a heading and its following paragraph */
+  h2 + p, h3 + p, h4 + p {
+    page-break-before: avoid;
+    break-before: avoid;
+  }
+
+  /* TOC: avoid page breaks inside entries */
+  .toc, .toc ul {
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  /* Images: don't overflow page width */
+  img {
+    max-width: 100%;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+}
