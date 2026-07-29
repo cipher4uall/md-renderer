@@ -1,6 +1,6 @@
 # md-renderer — Project Brief
 
-## Status: v3 — Mermaid Diagram Support Added (29 Jul 2026)
+## Status: v3.1 — Icon Library Added (30 Jul 2026)
 
 ### What exists
 - `render.py` — CLI tool with single-file and batch processing, diagram support
@@ -17,6 +17,8 @@
 - `test_sample.md` — Test doc with LaTeX math, tables
 - `test_figures.md` — Test doc for figure captions
 - `test_diagrams.md` — Test doc with Mermaid diagrams + math + tables
+- `assets/icons/` — 173 Tabler Icons (MIT) in 8 categories, with JSON index
+- `assets/icons/build_index.py` — Regenerates icon_index.json after adding SVGs
 
 ### Features
 
@@ -53,7 +55,16 @@
 - Progress output: `[1/3] filename.md`
 - Multi-format: `--format html,docx` renders both per file
 
-### CLI Usage
+#### Icon Library (NEW in v3.1)
+- 173 Tabler Icons (MIT-licensed) bundled as SVG in 8 categories
+- `{{icon:name}}` syntax in markdown → inline SVG (HTML) or PNG (DOCX)
+- Semantic color classes: success, danger, warning, info, muted
+- Size modifiers: small (0.8em), default (1.2em), large (2em)
+- Category-qualified lookup: `{{icon:infrastructure/database}}`
+- Tag-based fallback search
+- DOCX requires `rsvg-convert` (brew install librsvg)
+
+#### CLI Usage
 ```bash
 # Single file
 python3 render.py input.md -o output --theme navy --format html,docx
