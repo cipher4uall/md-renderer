@@ -1,0 +1,64 @@
+/* ===== Math Paper ===== */
+.paper-title-block {
+  text-align: center;
+  margin-bottom: 2em;
+  page-break-after: avoid;
+}
+.paper-title-block h1 {
+  font-size: 1.8em;
+  margin-bottom: 0.3em;
+}
+.paper-author {
+  font-size: 1em;
+  margin: 0.3em 0;
+}
+.paper-affiliation {
+  font-size: 0.9em;
+  color: var(--caption-color);
+  font-style: italic;
+}
+.paper-abstract {
+  border: 1px solid var(--table-border);
+  background: var(--blockquote-bg);
+  padding: 1em 1.5em;
+  margin: 1.5em 0;
+  font-size: 0.95em;
+  text-align: justify;
+}
+.paper-abstract .abstract-label {
+  font-weight: bold;
+  color: var(--heading-color);
+}
+.paper-keywords {
+  font-size: 0.9em;
+  color: var(--caption-color);
+  font-style: italic;
+  margin-bottom: 1.5em;
+}
+
+/* Theorem/Definition/Proof environments */
+.theorem, .definition, .lemma, .corollary, .proof {
+  margin: 1em 0;
+  padding: 0.5em 1em;
+  border-left: 3px solid var(--accent-color);
+  background: var(--blockquote-bg);
+  page-break-inside: avoid;
+}
+.theorem .label, .definition .label, .lemma .label, .corollary .label {
+  font-weight: bold;
+  color: var(--heading-color);
+}
+.proof .label { font-weight: bold; font-style: italic; }
+.proof .qed { float: right; }
+
+/* Equation numbering */
+.math-block {
+  position: relative;
+}
+.math-block .eq-number {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--caption-color);
+}

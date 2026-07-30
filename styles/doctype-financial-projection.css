@@ -1,0 +1,46 @@
+/* ===== Financial Projection ===== */
+.financial-table {
+  width: 100%;
+  font-size: 0.9em;
+  border-collapse: collapse;
+  margin: 0.5em 0;
+}
+.financial-table th {
+  background: var(--table-header-bg);
+  color: var(--table-header-color);
+  font-weight: bold;
+  padding: 4px 8px;
+  border: 1px solid var(--table-border);
+  text-align: center;
+  white-space: nowrap;
+}
+.financial-table td {
+  padding: 3px 8px;
+  border: 1px solid var(--table-border);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.financial-table td:first-child {
+  text-align: left;
+  font-weight: normal;
+}
+.financial-table tr.total-row td {
+  font-weight: bold;
+  border-top: 2px solid var(--heading-color);
+  background: var(--table-alt-bg);
+}
+.financial-table tr.subtotal-row td {
+  font-weight: bold;
+  font-style: italic;
+  background: var(--blockquote-bg);
+}
+
+/* Landscape page for financial docs */
+@page {
+  size: A4 landscape;
+  margin: 1.5cm 2cm 1.5cm 2cm;
+}
+@media print {
+  body { font-size: 10pt; }
+  .financial-table { font-size: 0.85em; }
+}

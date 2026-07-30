@@ -1,0 +1,30 @@
+# ACM Research Paper — two-column academic format
+doctype: acm-paper
+theme: navy
+format: html,docx
+
+body_size: 9pt
+body_line_height: "1.35"
+body_font: "'Latin Modern Roman', 'Times New Roman', Georgia, serif"
+heading_font: "'Latin Modern Roman', 'Times New Roman', Georgia, serif"
+
+page_size: A4
+page_margin: "1.5cm 1.5cm 1.5cm 1.5cm"
+page_max_width: "1000px"
+
+# Two-column layout
+two_column: true
+
+toc: false
+number_sections: true
+
+# ACM fields:
+#   paper_title, paper_authors, paper_abstract, paper_keywords, paper_affiliations
+#   paper_acm_class, paper_doi
+
+docx_header: null
+docx_footer: "Page {page} of {numpages}"
+
+no_katex: false
+no_mermaid: false
+no_icons: false

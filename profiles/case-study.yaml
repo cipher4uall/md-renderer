@@ -1,0 +1,26 @@
+# Case Study — IIFT MBA case study analysis
+doctype: case-study
+theme: navy
+format: html,docx
+
+body_size: 11pt
+body_line_height: "1.6"
+body_font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif
+heading_font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif
+
+page_size: A4
+page_margin: "2.5cm 2.5cm 2.5cm 2.5cm"
+page_max_width: "800px"
+
+toc: true
+toc_depth: 3
+
+# Case study fields:
+#   case_title, case_course, case_date, case_author
+
+docx_header: "{title}"
+docx_footer: "Page {page} of {numpages}"
+
+no_katex: false
+no_mermaid: false
+no_icons: false

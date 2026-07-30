@@ -1,0 +1,54 @@
+/* ===== ACM Paper — two-column layout ===== */
+.acm-paper {
+  column-count: 2;
+  column-gap: 1.5em;
+  column-rule: 1px solid var(--table-border);
+}
+.acm-paper h1 {
+  column-span: all;
+  font-size: 1.6em;
+  text-align: center;
+  border-bottom: 2px solid var(--accent-color);
+  padding-bottom: 0.3em;
+  margin-bottom: 0.5em;
+}
+.acm-paper .paper-authors {
+  column-span: all;
+  text-align: center;
+  font-size: 0.95em;
+  margin-bottom: 0.3em;
+}
+.acm-paper .paper-affiliations {
+  column-span: all;
+  text-align: center;
+  font-size: 0.85em;
+  color: var(--caption-color);
+  margin-bottom: 1em;
+}
+.acm-paper .paper-abstract {
+  column-span: all;
+  font-size: 0.9em;
+  text-align: justify;
+  border-left: 3px solid var(--accent-color);
+  padding-left: 1em;
+  margin-bottom: 1.5em;
+}
+.acm-paper .paper-keywords {
+  column-span: all;
+  font-size: 0.85em;
+  color: var(--caption-color);
+  font-style: italic;
+  margin-bottom: 1em;
+}
+.acm-paper h2 {
+  font-size: 1.15em;
+  border-bottom: none;
+}
+.acm-paper p { text-align: justify; font-size: 0.9em; }
+.acm-paper table { font-size: 0.85em; }
+.acm-paper figure { column-break-inside: avoid; }
+.acm-paper pre { column-break-inside: avoid; font-size: 0.82em; }
+
+@media print {
+  .acm-paper { column-count: 2; }
+}

@@ -1,0 +1,24 @@
+# Presentation — slide-style HTML output
+doctype: presentation
+theme: coral
+format: html
+
+body_size: 18pt
+body_line_height: "1.4"
+body_font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif
+heading_font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif
+
+page_size: A4
+page_margin: "0"
+page_max_width: "1280px"
+
+toc: false
+
+# Each H1 or H2 starts a new slide
+slide_mode: true
+
+no_katex: false
+no_mermaid: false
+no_icons: false
+
+_presentation: true

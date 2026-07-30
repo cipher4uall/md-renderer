@@ -1,0 +1,26 @@
+/* ===== Case Study ===== */
+.case-study-header {
+  border: 1px solid var(--table-border);
+  background: var(--blockquote-bg);
+  padding: 1em 1.5em;
+  margin-bottom: 2em;
+  page-break-after: avoid;
+}
+.case-study-header h1 {
+  text-align: left;
+  border-bottom: none;
+  margin-top: 0;
+  font-size: 1.6em;
+}
+.case-study-meta {
+  margin-top: 0.5em;
+  font-size: 0.9em;
+  color: var(--caption-color);
+}
+.case-study-meta span {
+  margin-right: 2em;
+}
+.case-study-meta .label {
+  font-weight: bold;
+  color: var(--heading-color);
+}

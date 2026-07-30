@@ -1,0 +1,53 @@
+# md-renderer configuration schema
+# ================================
+# Copy this to md-renderer.yaml or pass via --config.
+# All values are optional — CLI flags override config file values.
+# Document type profiles (loaded via --doctype) provide presets that
+# the config file and CLI can override.
+
+# --- Output ---
+output: null              # output path (single file) or null
+output_dir: null          # output directory (batch mode)
+format: html              # html, docx, or html,docx
+theme: navy               # navy, mist, sage, lavender, coral, or custom CSS path
+
+# --- Document ---
+doctype: null             # letter, memo, report, case-study, financial-projection,
+                           # math-paper, acm-paper, spreadsheet, presentation, or null
+title: null               # document title (default: first H1)
+author: null              # author name (used in headers, cover pages)
+date: null                # document date (default: today)
+lang: en-GB               # HTML lang attribute
+
+# --- Typography ---
+body_font: null            # CSS font-family override
+heading_font: null
+body_size: null             # e.g. "11pt"
+body_line_height: null      # e.g. "1.6"
+
+# --- Page layout ---
+page_size: A4               # A4, Letter, Legal
+page_margin: null           # CSS margin override
+page_max_width: null        # max-width for screen display
+page_bg: null               # background color
+
+# --- HTML options ---
+print_header: null          # header text for print mode
+css: null                   # additional CSS to inject (string or path)
+no_katex: false              # disable KaTeX math rendering (for non-math docs)
+no_mermaid: false            # disable Mermaid diagram rendering
+no_icons: false              # disable icon library
+
+# --- DOCX options ---
+reference_docx: null         # custom reference docx path
+docx_header: null            # header text (use {title} for document title)
+docx_footer: null            # footer text (use {page}, {numpages})
+
+# --- Security ---
+max_file_size_mb: 10         # max input file size
+allow_external_icons: false  # allow icons from outside bundled library
+
+# --- Processing ---
+toc: false                   # generate table of contents
+toc_depth: 3                 # TOC heading depth
+number_sections: false       # auto-number section headings

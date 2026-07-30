@@ -1,0 +1,25 @@
+# Spreadsheet — tabular data display, landscape, dense
+doctype: spreadsheet
+theme: sage
+format: html
+
+body_size: 10pt
+body_line_height: "1.3"
+body_font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif
+heading_font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif
+
+page_size: A4
+page_margin: "1cm 1.5cm 1cm 1.5cm"
+page_max_width: "1400px"
+
+# Landscape for wide tables
+page_landscape: true
+
+toc: false
+
+# Spreadsheet-specific: dense tables, no paragraph spacing
+no_katex: true
+no_mermaid: true
+no_icons: true
+
+_spreadsheet: true

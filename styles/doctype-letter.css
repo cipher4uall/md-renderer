@@ -1,0 +1,57 @@
+/* ===== Letter ===== */
+.letter-header {
+  margin-bottom: 2em;
+}
+.letter-sender {
+  text-align: left;
+  font-size: 10pt;
+  line-height: 1.4;
+  color: var(--caption-color);
+}
+.letter-sender .name {
+  font-weight: bold;
+  color: var(--heading-color);
+  font-size: 11pt;
+}
+.letter-date {
+  text-align: right;
+  margin-top: 0.5em;
+}
+.letter-recipient {
+  margin-top: 1.5em;
+  text-align: left;
+}
+.letter-subject {
+  margin-top: 1.5em;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--heading-color);
+  border-bottom: 1px solid var(--accent-color);
+  padding-bottom: 0.3em;
+}
+.letter-salutation {
+  margin-top: 1em;
+}
+.letter-body p {
+  text-align: justify;
+}
+.letter-closing {
+  margin-top: 2em;
+}
+.letter-signature {
+  margin-top: 2em;
+  font-weight: bold;
+  color: var(--heading-color);
+}
+.letter-signature-title {
+  font-weight: normal;
+  font-size: 0.9em;
+  color: var(--caption-color);
+}
+@media print {
+  .letter-header { page-break-after: avoid; }
+  .letter-subject { page-break-after: avoid; }
+  .letter-salutation { page-break-after: avoid; }
+  .letter-closing { page-break-before: avoid; }
+}

@@ -1,0 +1,27 @@
+# Math Paper — mathematical/physics paper with heavy LaTeX
+doctype: math-paper
+theme: mist
+format: html,docx
+
+body_size: 11pt
+body_line_height: "1.5"
+body_font: "'Latin Modern Roman', 'Times New Roman', Georgia, serif"
+heading_font: "'Latin Modern Roman', 'Times New Roman', Georgia, serif"
+
+page_size: A4
+page_margin: "2.5cm 2.5cm 2.5cm 2.5cm"
+page_max_width: "780px"
+
+toc: false
+number_sections: true
+
+# Math paper fields:
+#   paper_title, paper_author, paper_abstract, paper_affiliation
+
+docx_header: null
+docx_footer: "Page {page} of {numpages}"
+
+# Heavy math support
+no_katex: false
+no_mermaid: false
+no_icons: false

@@ -1,0 +1,29 @@
+# Financial Projection — spreadsheet-like tables, bold headers
+doctype: financial-projection
+theme: sage
+format: html,docx
+
+body_size: 10pt
+body_line_height: "1.4"
+body_font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif
+heading_font: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif
+
+page_size: A4
+page_margin: "1.5cm 2cm 1.5cm 2cm"
+page_max_width: "1000px"
+
+# Financial projections need wide tables, landscape option
+page_landscape: true
+
+toc: false
+
+# Financial fields:
+#   proj_title, proj_company, proj_period, proj_currency
+
+docx_header: "{title}"
+docx_footer: "Page {page} of {numpages}"
+
+# Math useful for formulas
+no_katex: false
+no_mermaid: false
+no_icons: true

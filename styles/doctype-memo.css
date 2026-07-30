@@ -1,0 +1,46 @@
+/* ===== Memo ===== */
+.memo-header {
+  border: 2px solid var(--heading-color);
+  padding: 1em 1.5em;
+  margin-bottom: 1.5em;
+  page-break-after: avoid;
+}
+.memo-header h1 {
+  text-align: center;
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-top: 0;
+  font-size: 1.5em;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+.memo-meta {
+  margin-top: 0.8em;
+  border-top: 1px solid var(--accent-color);
+  padding-top: 0.8em;
+}
+.memo-meta table {
+  width: 100%;
+  border: none;
+  font-size: 0.95em;
+}
+.memo-meta td {
+  border: none;
+  padding: 2px 8px;
+}
+.memo-meta td:first-child {
+  font-weight: bold;
+  width: 80px;
+  color: var(--heading-color);
+  text-transform: uppercase;
+  font-size: 0.85em;
+  vertical-align: top;
+}
+.memo-meta td:last-child {
+  font-weight: normal;
+}
+.memo-divider {
+  border: none;
+  border-top: 2px solid var(--accent-color);
+  margin: 1em 0;
+}

@@ -1,0 +1,33 @@
+# Letter — formal business letter
+doctype: letter
+theme: navy
+format: html,docx
+
+# Typography — formal, readable
+body_size: 12pt
+body_line_height: "1.5"
+body_font: "Georgia, 'Times New Roman', serif"
+heading_font: "Georgia, 'Times New Roman', serif"
+
+# Page layout
+page_size: A4
+page_margin: "2.5cm 3cm 2.5cm 3cm"
+page_max_width: "720px"
+
+# Letter-specific front matter (from YAML frontmatter or CLI)
+# Fields used by letter template:
+#   sender_name, sender_addr, sender_phone, sender_email
+#   recipient_name, recipient_addr
+#   date_line, subject_line, salutation, closing, signature_name, signature_title
+
+# DOCX
+docx_header: null
+docx_footer: "Page {page} of {numpages}"
+
+# No math/diagrams by default for letters
+no_katex: true
+no_mermaid: true
+no_icons: true
+
+# Letter-specific CSS injected via template
+_letter: true

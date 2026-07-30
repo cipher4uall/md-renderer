@@ -1,23 +1,60 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="{{ lang }}">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ title }}</title>
 
+  {% if not no_katex %}
   <!-- KaTeX CSS (inline for standalone HTML) -->
   <style>
 {{ katex_css|safe }}
   </style>
+  {% endif %}
 
-  <!-- Base + theme CSS (inline for standalone HTML) -->
+  <!-- Base CSS -->
   <style>
 {{ base_css|safe }}
+  </style>
+
+  <!-- Theme CSS -->
+  {% if theme_css %}
+  <style>
 {{ theme_css|safe }}
+  </style>
+  {% endif %}
+
+  <!-- Doctype CSS -->
+  {% if doctype_css %}
+  <style>
+{{ doctype_css|safe }}
+  </style>
+  {% endif %}
+
+  <!-- Custom CSS (from config or --css) -->
+  {% if custom_css %}
+  <style>
+{{ custom_css|safe }}
+  </style>
+  {% endif %}
+
+  <!-- Inline CSS variables from config -->
+  <style>
+  :root {
+    {% if body_font %}--body-font: {{ body_font }};{% endif %}
+    {% if heading_font %}--heading-font: {{ heading_font }};{% endif %}
+    {% if body_size %}--body-size: {{ body_size }};{% endif %}
+    {% if body_line_height %}--body-line-height: {{ body_line_height }};{% endif %}
+    {% if page_max_width %}--page-max-width: {{ page_max_width }};{% endif %}
+    {% if page_margin %}--page-margin: {{ page_margin }};{% endif %}
+    {% if page_bg %}--page-bg: {{ page_bg }};{% endif %}
+  }
+  {% if page_size %}
+  @page { size: {{ page_size }}{% if page_landscape %} landscape{% endif %}; }
+  {% endif %}
   </style>
 
   {% if print_header %}
-  <!-- Print header -->
   <style>
     @media print {
       .print-header {
@@ -35,24 +72,175 @@
   </style>
   {% endif %}
 </head>
-<body>
+<body class="{% if doctype %}doctype-{{ doctype }}{% endif %}">
 
   {% if print_header %}
   <div class="print-header">{{ print_header }}</div>
   {% endif %}
 
+  {% if doctype == 'letter' %}
+  <div class="letter-header">
+    {% if sender_name %}
+    <div class="letter-sender">
+      <div class="name">{{ sender_name }}</div>
+      {% if sender_addr %}<div>{{ sender_addr|replace('\n', '<br>') }}</div>{% endif %}
+      {% if sender_phone or sender_email %}
+      <div>
+        {% if sender_phone %}{{ sender_phone }}{% endif %}
+        {% if sender_phone and sender_email %} | {% endif %}
+        {% if sender_email %}{{ sender_email }}{% endif %}
+      </div>
+      {% endif %}
+    </div>
+    {% endif %}
+    {% if date_line %}
+    <div class="letter-date">{{ date_line }}</div>
+    {% endif %}
+    {% if recipient_name %}
+    <div class="letter-recipient">
+      <div>{{ recipient_name }}</div>
+      {% if recipient_addr %}<div>{{ recipient_addr|replace('\n', '<br>') }}</div>{% endif %}
+    </div>
+    {% endif %}
+    {% if subject_line %}
+    <div class="letter-subject">{{ subject_line }}</div>
+    {% endif %}
+    {% if salutation %}
+    <div class="letter-salutation">{{ salutation }}</div>
+    {% endif %}
+  </div>
+  <div class="letter-body">
+  {% endif %}
+
+  {% if doctype == 'memo' %}
+  <div class="memo-header">
+    <h1>MEMORANDUM</h1>
+    <div class="memo-meta">
+      <table>
+        {% if memo_to %}<tr><td>To</td><td>{{ memo_to }}</td></tr>{% endif %}
+        {% if memo_from %}<tr><td>From</td><td>{{ memo_from }}</td></tr>{% endif %}
+        {% if memo_date %}<tr><td>Date</td><td>{{ memo_date }}</td></tr>{% endif %}
+        {% if memo_subject %}<tr><td>Subject</td><td>{{ memo_subject }}</td></tr>{% endif %}
+        {% if memo_cc %}<tr><td>Cc</td><td>{{ memo_cc }}</td></tr>{% endif %}
+      </table>
+    </div>
+  </div>
+  <hr class="memo-divider">
+  {% endif %}
+
+  {% if doctype == 'report' %}
+  {% if report_title %}
+  <div class="report-cover">
+    {% if report_org %}<div class="report-org">{{ report_org }}</div>{% endif %}
+    <h1>{{ report_title }}</h1>
+    {% if report_subtitle %}<div class="report-subtitle">{{ report_subtitle }}</div>{% endif %}
+    {% if report_author %}<div class="report-author">{{ report_author }}</div>{% endif %}
+    {% if report_date %}<div class="report-date">{{ report_date }}</div>{% endif %}
+    {% if report_version %}<div class="report-version">Version {{ report_version }}</div>{% endif %}
+    {% if report_confidentiality %}<div class="report-confidentiality">{{ report_confidentiality }}</div>{% endif %}
+  </div>
+  {% endif %}
+  {% endif %}
+
+  {% if doctype == 'case-study' %}
+  <div class="case-study-header">
+    <h1>{{ title }}</h1>
+    {% if case_course or case_date or case_author %}
+    <div class="case-study-meta">
+      {% if case_course %}<span><span class="label">Course:</span> {{ case_course }}</span>{% endif %}
+      {% if case_author %}<span><span class="label">Author:</span> {{ case_author }}</span>{% endif %}
+      {% if case_date %}<span><span class="label">Date:</span> {{ case_date }}</span>{% endif %}
+    </div>
+    {% endif %}
+  </div>
+  {% endif %}
+
+  {% if doctype == 'acm-paper' %}
+  {% if paper_title %}
+  <h1>{{ paper_title }}</h1>
+  {% endif %}
+  {% if paper_authors %}
+  <div class="paper-authors">{{ paper_authors }}</div>
+  {% endif %}
+  {% if paper_author %}
+  <div class="paper-authors">{{ paper_author }}</div>
+  {% endif %}
+  {% if paper_affiliations %}
+  <div class="paper-affiliations">{{ paper_affiliations }}</div>
+  {% endif %}
+  {% if paper_abstract %}
+  <div class="paper-abstract">
+    <span class="abstract-label">Abstract.</span> {{ paper_abstract }}
+  </div>
+  {% endif %}
+  {% if paper_keywords %}
+  <div class="paper-keywords">Keywords: {{ paper_keywords }}</div>
+  {% endif %}
+  <div class="acm-paper">
+  {% endif %}
+
+  {% if doctype == 'math-paper' %}
+  {% if paper_title %}
+  <div class="paper-title-block">
+    <h1>{{ paper_title }}</h1>
+    {% if paper_author %}<div class="paper-author">{{ paper_author }}</div>{% endif %}
+    {% if paper_affiliation %}<div class="paper-affiliation">{{ paper_affiliation }}</div>{% endif %}
+  </div>
+  {% endif %}
+  {% if paper_abstract %}
+  <div class="paper-abstract">
+    <span class="abstract-label">Abstract.</span> {{ paper_abstract }}
+  </div>
+  {% endif %}
+  {% if paper_keywords %}
+  <div class="paper-keywords">Keywords: {{ paper_keywords }}</div>
+  {% endif %}
+  {% endif %}
+
+  {% if doctype == 'financial-projection' %}
+  {% if proj_title %}<h1>{{ proj_title }}</h1>{% endif %}
+  {% if proj_company or proj_period or proj_currency %}
+  <div class="case-study-meta" style="margin-bottom: 1em;">
+    {% if proj_company %}<span><b>Company:</b> {{ proj_company }}</span>{% endif %}
+    {% if proj_period %}<span><b>Period:</b> {{ proj_period }}</span>{% endif %}
+    {% if proj_currency %}<span><b>Currency:</b> {{ proj_currency }}</span>{% endif %}
+  </div>
+  {% endif %}
+  {% endif %}
+
+  {% if doctype == 'spreadsheet' %}
+  <div class="spreadsheet-wrapper">
+  {% endif %}
+
   {{ content_html|safe }}
 
+  {% if doctype == 'spreadsheet' %}
+  </div>
+  {% endif %}
+
+  {% if doctype == 'letter' %}
+  </div>
+  {% if closing %}
+  <div class="letter-closing">{{ closing }}</div>
+  {% endif %}
+  {% if signature_name %}
+  <div class="letter-signature">{{ signature_name }}</div>
+  {% if signature_title %}<div class="letter-signature-title">{{ signature_title }}</div>{% endif %}
+  {% endif %}
+  {% endif %}
+
+  {% if doctype == 'acm-paper' %}
+  </div>
+  {% endif %}
+
+  {% if not no_katex %}
   <!-- KaTeX JS (inline for standalone HTML) -->
   <script>
 {{ katex_js|safe }}
   </script>
-
-  <!-- Auto-render math -->
   <script>
 {{ katex_autorender|safe }}
   </script>
-
   <script>
     document.addEventListener("DOMContentLoaded", function() {
       renderMathInElement(document.body, {
@@ -68,6 +256,7 @@
       });
     });
   </script>
+  {% endif %}
 
 </body>
 </html>
